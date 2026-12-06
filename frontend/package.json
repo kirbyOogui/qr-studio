@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "clsx": "^2.1.1",
-    "dompurify": "^3.2.3",
+    "dompurify": "^3.5.1",
     "jspdf": "^4.2.1",
     "next": "16.5.0",
     "qr-code-styling": "^1.9.2",
